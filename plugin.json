@@ -1,0 +1,11 @@
+{
+  "name": "MiPack Cine",
+  "description": "Extensión unificada de pelis y series",
+  "version": 1,
+  "language": "es",
+  "type": "movies|series",
+  "authors": ["blooderscrew"],
+  "url": "https://github.com/blooderscrew/MiPackCine-Cloudstream",
+  "icon": "",
+  "x": 0
+}
